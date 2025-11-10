@@ -28,7 +28,7 @@ def main():
         print_stats(stats)
 
     #mesh visualization example
-    mesh_to_view = meshes['girl.obj']
+    mesh_to_view = meshes['branch.obj']
     show_mesh(mesh_to_view)
     
 if __name__ == "__main__":
