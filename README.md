@@ -1,6 +1,4 @@
-Here is the full README content in markdown format section-by-section as requested:
 
-```markdown
 # Mixar 3D Mesh Preprocessing
 
 ## 1. Project Title and Description
@@ -29,7 +27,16 @@ pip install numpy pandas trimesh tabulate
 ---
 
 ## 3. Usage Instructions
-
+### Data Analysis:
+To run analysis step
+```
+python process_meshes.py
+```
+ This script will:
+     -  give you information about Number of vertices.
+     - render Minimum, maximum, mean, and standard deviation per axis  as output
+     - An example for the loaded obj from `8samples/`
+     
 ### Run preprocessing:
 ```
 python mesh_preprocessing.py
